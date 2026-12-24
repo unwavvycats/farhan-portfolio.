@@ -1,248 +1,85 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Farhan Fathurrahman, IT and AI Automation Engineer</title>
-<meta name="description" content="IT and AI automation engineer with production experience across full stack development, CRM orchestration and applied AI. Based in Bali, Indonesia.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Farhan Fathurrahman, AI and Automation Engineer</title>
+<meta name="description" content="I build the systems a business runs on every day, then stay to keep them running: AI agents, CRM automation, reporting and websites. Based in Bali.">
+<meta name="theme-color" content="#a5d6f5">
+<link rel="canonical" href="https://farhan-portfolio.aanmusafarhan.workers.dev/">
+<meta property="og:type" content="website"><meta property="og:title" content="Farhan Fathurrahman, AI and Automation Engineer"><meta property="og:description" content="I build the systems a business runs on every day, then stay to keep them running: AI agents, CRM automation, reporting and websites. Based in Bali."><meta property="og:url" content="https://farhan-portfolio.aanmusafarhan.workers.dev/"><meta property="og:image" content="https://farhan-portfolio.aanmusafarhan.workers.dev/img/share.v1.jpg"><meta name="twitter:card" content="summary_large_image">
+<script>
+/* Loading screen: first visit of the session only. Opens when ready, after 1.2 s at least and 6 s at most. */
+(function(d,w){var h=d.documentElement,seen;try{seen=sessionStorage.getItem("opened")}catch(e){seen=1}
+if(seen||location.hash)return;h.classList.add("loading");
+var t0=performance.now(),open=0,light=0,share={pictures:35,type:10,shape:30,engine:15,warm:10},got={};
+function el(i){return d.getElementById(i)}
+function go(){if(open)return;open=1;try{sessionStorage.setItem("opened","1")}catch(e){}
+h.classList.add("opening");h.classList.remove("loading");setTimeout(function(){h.classList.remove("opening");var l=el("loader");l&&l.remove()},1700)}
+w.FF={report:function(k,v,add){got[k]=Math.min(1,add?(got[k]||0)+v:v);var s=0;for(var i in got)s+=got[i]*share[i];var b=el("bar");if(b)b.style.transform="translateX("+(Math.min(100,s)-100)+"%)"},
+ready:function(){setTimeout(go,Math.max(0,1200-(performance.now()-t0)))},light:function(){return !!light}};
+setTimeout(function(){var m=el("loading-text");if(m&&!open)m.textContent="Almost there, just a few more seconds"},2000);
+setTimeout(function(){if(!open){light=1;go()}},6000)})(document,window)
+</script>
+<link rel="preload" href="/fonts/onest-latin.v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/tokens.css">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="icon" href="/img/icon.v1.png" type="image/png">
+<link rel="apple-touch-icon" href="/img/icon.v1.png">
 </head>
 <body>
-
-<div class="frame">
-  <div class="frame__inner">
-
-    <header class="nav">
-      <a class="logo" href="#top" aria-label="Back to top">
-        <span class="logo__mark" aria-hidden="true">
-          <i></i><i></i><i></i><i></i>
-        </span>
-        <span class="logo__text">FF</span>
-      </a>
-
-      <nav class="nav__links" id="navLinks">
-        <a href="#work">WORK</a>
-        <a href="#skills">SKILLS</a>
-        <a href="#education">EDUCATION</a>
-        <a href="#contact">CONTACT</a>
-      </nav>
-
-      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
-        <span></span><span></span><span></span>
-      </button>
-    </header>
-
-    <main>
-
-      <section class="hero" id="top">
-        <div class="hero__bg" aria-hidden="true"></div>
-        <canvas class="hero__trail" id="heroTrail" aria-hidden="true"></canvas>
-
-        <div class="hero__id-card reveal">
-          <div class="avatar">
-            <img src="images/profile.jpg" alt="Farhan Fathurrahman" width="56" height="56" loading="lazy">
-          </div>
-          <div class="hero__id-text">
-            <span>FF</span>
-            <span>BALI, ID</span>
-          </div>
-        </div>
-
-        <p class="eyebrow reveal">IT AND AI AUTOMATION ENGINEER</p>
-
-        <h1 class="hero__headline">
-          <span class="word-mask"><span class="word">FARHAN</span></span>
-          <span class="word-mask"><span class="word">FATHURRAHMAN</span></span>
-        </h1>
-
-        <div class="hero__meta reveal">
-          <span class="pill pill--static">BALI, INDONESIA</span>
-          <a class="pill" href="mailto:aanmusafarhan@gmail.com">EMAIL</a>
-          <a class="pill" href="tel:+6287857583000">+62 878 5758 3000</a>
-          <a class="pill" href="https://linkedin.com/in/farhanfathurrahman/" target="_blank" rel="noopener">LINKEDIN</a>
-        </div>
-
-        <a class="cta reveal" href="#contact">GET IN TOUCH</a>
-      </section>
-
-      <section class="summary" id="about">
-        <p class="reveal">
-          IT and AI automation engineer with production experience across full stack development, CRM orchestration and applied AI. Currently own the end to end AI lead pipeline at a luxury wellness brand, architecting a multi platform sales agent across Relevance AI, Pipedream, GoHighLevel and n8n, with LLM output validation guardrails protecting revenue critical customer conversations. Experienced in rollback safe automation design, technical SEO delivery and AI model and vendor cost governance within a live, high risk revenue environment.
-        </p>
-      </section>
-
-      <section class="work" id="work">
-        <h2 class="section-label reveal">WORK EXPERIENCE</h2>
-
-        <ol class="timeline">
-          <li class="entry reveal">
-            <div class="entry__date">NOV 2025 TO PRESENT</div>
-            <div class="entry__body">
-              <h3 class="entry__role">IT and AI Optimisation Specialist</h3>
-              <p class="entry__org">Wellness by Solace Pte Ltd, Bali</p>
-              <ul class="entry__list">
-                <li>Architected and operate Amara, a production AI sales agent handling inbound lead qualification, nurture and human handoff across WhatsApp and Instagram, supporting 10 to 50 leads per day and 100 to 1,000 automation executions per day via Relevance AI, Pipedream and GoHighLevel.</li>
-                <li>Conducted a 30 day comparative evaluation of Gemini against Claude Sonnet 4.6 for the Amara reasoning layer and a five month Pipedream subscription cost review, informing a model retention decision and a plan retention decision that avoided an unjustified cost increase.</li>
-                <li>Engineered cross functional n8n automation systems, including a GoHighLevel invoice to inventory pipeline and a full office overtime tracking system built on Google Forms, Google Sheets and two n8n workflows, extending automation coverage beyond the AI sales pipeline into finance and workforce operations.</li>
-                <li>Delivered the WBS website build in Elementor with custom HTML, CSS and JavaScript, then led a Polylang based multilingual rollout adding an Indonesian language subdirectory and resolved Google Search Console indexing and structured data errors across all live pages.</li>
-                <li>Established incident management and change control protocols for revenue impacting automations, including rollback playbooks, a PowerShell triggered webhook incident logging system, Google Workspace two step verification enforcement and scheduled Basecamp OAuth token rotation.</li>
-                <li>Led a company wide Claude AI rollout across five departments, producing department specific use cases and a live demo, while onboarding new starters to the automation stack and coordinating provisioning of five new business phone numbers.</li>
-              </ul>
-            </div>
-          </li>
-
-          <li class="entry reveal">
-            <div class="entry__date">FEB 2024 TO NOV 2025</div>
-            <div class="entry__body">
-              <h3 class="entry__role">Full Stack Engineer and Product Development Manager</h3>
-              <p class="entry__org">Bumpcube Pte Ltd, Remote</p>
-              <ul class="entry__list">
-                <li>Delivered a cross platform customer portal in Flutter with Node.js and MySQL APIs, improving data accessibility for approximately 200 end users across web and mobile.</li>
-                <li>Rebuilt the company website on WordPress with Docker containerisation, reducing deployment time by approximately 60 percent and improving page load performance within a three month deadline.</li>
-                <li>Automated internal support queries via a Python Telegram bot, reducing manual response workload by an estimated 30 percent across the operations team.</li>
-              </ul>
-            </div>
-          </li>
-
-          <li class="entry reveal">
-            <div class="entry__date">FEB 2022 TO JUN 2022</div>
-            <div class="entry__body">
-              <h3 class="entry__role">IT Intern</h3>
-              <p class="entry__org">IT Directorate Division, XL Axiata Tbk, Jakarta</p>
-              <ul class="entry__list">
-                <li>Built automated reporting pipelines in Power BI and Excel, improving data accuracy and reducing manual reporting workload across more than 20 internal teams.</li>
-                <li>Designed interactive dashboards for real time monitoring of key sales metrics, supporting data driven decisions at the IT directorate level.</li>
-              </ul>
-            </div>
-          </li>
-        </ol>
-      </section>
-
-      <section class="skills" id="skills">
-        <h2 class="section-label reveal">SKILLS</h2>
-
-        <div class="skills__grid">
-          <div class="skills__group reveal">
-            <h3>Automation and Integration</h3>
-            <div class="chips">
-              <span class="chip">GOHIGHLEVEL</span>
-              <span class="chip">PIPEDREAM</span>
-              <span class="chip">RELEVANCE AI</span>
-              <span class="chip">N8N</span>
-              <span class="chip">REST APIS</span>
-              <span class="chip">WEBHOOKS</span>
-            </div>
-          </div>
-
-          <div class="skills__group reveal">
-            <h3>Full Stack and Development</h3>
-            <div class="chips">
-              <span class="chip">PYTHON</span>
-              <span class="chip">NODE.JS</span>
-              <span class="chip">JAVASCRIPT</span>
-              <span class="chip">FLUTTER</span>
-              <span class="chip">WORDPRESS</span>
-              <span class="chip">ELEMENTOR</span>
-            </div>
-          </div>
-
-          <div class="skills__group reveal">
-            <h3>Data, Automation and SEO</h3>
-            <div class="chips">
-              <span class="chip">GOOGLE SHEETS AUTOMATION</span>
-              <span class="chip">POWER BI</span>
-              <span class="chip">NUMPY</span>
-              <span class="chip">PANDAS</span>
-              <span class="chip">TECHNICAL SEO</span>
-              <span class="chip">GOOGLE SEARCH CONSOLE</span>
-            </div>
-          </div>
-
-          <div class="skills__group reveal">
-            <h3>Tools and Platforms</h3>
-            <div class="chips">
-              <span class="chip">BASECAMP</span>
-              <span class="chip">DOCKER</span>
-              <span class="chip">MYSQL</span>
-              <span class="chip">GOOGLE WORKSPACE ADMIN</span>
-            </div>
-          </div>
-
-          <div class="skills__group reveal">
-            <h3>Languages</h3>
-            <div class="chips">
-              <span class="chip">BAHASA INDONESIA, NATIVE</span>
-              <span class="chip">ENGLISH, PROFESSIONAL</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="education" id="education">
-        <h2 class="section-label reveal">EDUCATION</h2>
-        <div class="entry entry--simple reveal">
-          <div class="entry__date">GRADUATED SEP 2023</div>
-          <div class="entry__body">
-            <h3 class="entry__role">Bachelor of Engineering, Computer Engineering</h3>
-            <p class="entry__org">Brawijaya University, Malang</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="projects" id="projects">
-        <h2 class="section-label reveal">PROJECTS</h2>
-        <div class="project-list">
-          <div class="project-card reveal">
-            <div class="project-card__shot">
-              <img src="images/projects/wbs-website.jpg" alt="Wellness by Solace homepage screenshot" width="1200" height="750" loading="lazy">
-            </div>
-            <div class="project-card__body">
-              <h3>Wellness by Solace, Website Rebuild</h3>
-              <span class="tag">LIVE</span>
-              <a class="project-card__link" href="https://wellnessbysolace.com/" target="_blank" rel="noopener">VISIT SITE →</a>
-            </div>
-          </div>
-
-          <div class="project-card reveal">
-            <div class="project-card__shot">
-              <img src="images/projects/bumpcube.jpg" alt="Bumpcube customer portal dashboard screenshot" width="1200" height="750" loading="lazy">
-            </div>
-            <div class="project-card__body">
-              <h3>Bumpcube, Customer Portal</h3>
-              <span class="tag">ARCHIVED</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-    </main>
-
-    <footer class="footer" id="contact">
-      <div class="footer__row">
-        <div class="footer__col">
-          <p class="eyebrow">GET IN TOUCH</p>
-          <a class="footer__link" href="mailto:aanmusafarhan@gmail.com">aanmusafarhan@gmail.com</a>
-          <a class="footer__link" href="tel:+6287857583000">+62 878 5758 3000</a>
-          <a class="footer__link" href="https://linkedin.com/in/farhanfathurrahman/" target="_blank" rel="noopener">LinkedIn, Farhan Fathurrahman</a>
-        </div>
-        <div class="footer__col footer__col--right">
-          <p class="eyebrow">LOCATION</p>
-          <p class="footer__text">Bali, Indonesia</p>
-        </div>
-      </div>
-      <div class="footer__bottom">
-        <span>© <span id="year"></span> Farhan Fathurrahman</span>
-        <span>Built with plain HTML, CSS and JavaScript</span>
-      </div>
-    </footer>
-
-  </div>
+<a class="skip" href="#experience">Skip to content</a>
+<div class="loader" id="loader">
+<img class="curtain curtain-l" src="/img/curtain.v1.webp" alt="" fetchpriority="high"><img class="curtain curtain-r" src="/img/curtain.v1.webp" alt="">
+<div class="loader-text"><p class="loader-name">Farhan Fathurrahman</p><p id="loading-text" role="status">Farhan is preparing your page</p><div class="bar" aria-hidden="true"><i id="bar"></i></div></div>
 </div>
-
-<script src="script.js"></script>
-<script src="hero-trail.js"></script>
+<nav class="menu" aria-label="Sections"><div class="menu-track"><ul><li><a href="#summary" aria-current="true">Summary</a></li><li><a href="#experience">Experience</a></li><li><a href="#work">Work</a></li><li><a href="#projects">Projects</a></li><li><a href="#milestones">Milestones</a></li><li><a href="#contact">Contact</a></li></ul><div class="menu-glow" aria-hidden="true"><ul><li><span>Summary</span></li><li><span>Experience</span></li><li><span>Work</span></li><li><span>Projects</span></li><li><span>Milestones</span></li><li><span>Contact</span></li></ul></div></div></nav>
+<main>
+<section class="hero" id="summary" aria-label="Summary">
+<div class="cloud cloud-l" data-depth="14"><img src="/img/cloud-l.v1.webp" width="1200" height="840" alt=""></div><div class="cloud cloud-r" data-depth="20"><img src="/img/cloud-r.v1.webp" width="1200" height="840" alt=""></div>
+<div class="hero-gap"></div>
+<div class="name-row"><div class="name" id="name"><img src="/img/name.v1.webp" width="1600" height="588" alt="farhan, in glossy bubble letters"></div></div>
+<div class="floor"><div class="cloud cloud-front" data-depth="30"><img src="/img/cloud-front.v1.webp" width="2400" height="560" alt=""></div>
+<div class="wrap floor-row">
+<div class="intro"><h1>AI and Automation Engineer</h1>
+<p class="lead">I'm Farhan Fathurrahman, based in Bali. I build the systems a business runs on every day, then stay to keep them running: AI agents, CRM automation, reporting and websites.</p>
+<div class="buttons"><a class="button main" href="#contact">Let's talk</a><a class="button" href="#work">See selected work</a></div></div>
+<dl class="figures"><div><dt>report figures checked against the CRM, 0 differences</dt><dd>1,701</dd></div><div><dt>messages exported for analysis, 0 errors</dt><dd>56,958</dd></div><div><dt>mobile PageSpeed on 18 company pages</dt><dd>96+</dd></div></dl>
+</div></div>
+</section>
+<section class="section" id="experience"><div class="wrap">
+<header class="section-head"><h2>Experience</h2></header>
+<div class="cards">
+<article class="card wide rise"><div class="body job"><div class="body-col job-head"><p class="small">November 2025 to now, Bali</p><h3>Wellness by Solace</h3><p class="role">IT and AI Optimisation Specialist</p><p>A wellness equipment brand registered in Singapore, with operations in Bali. I look after the systems its sales, marketing and office teams work in.</p><p class="small">GoHighLevel, n8n, Relevance AI, Supabase, WordPress, Elementor, Cloudflare, Python, JavaScript</p></div>
+<div class="duties"><section><h4>AI sales agent</h4><p>I run Amara day to day: instructions, tools, testing and incidents. TGS built the original. I rebuilt its message flow in December 2026.</p></section><section><h4>CRM and automation</h4><p>Workflows that route leads, follow up, sync data and raise an alert when something fails.</p></section><section><h4>Website</h4><p>Led the new site live with the team, then its Indonesian version, search indexing and mobile speed.</p></section><section><h4>Office systems and training</h4><p>Claude for five departments, written procedures, and a second internet line that takes over by itself.</p></section></div></div></article>
+<article class="card rise"><div class="body"><div class="job-head"><p class="small">February 2024 to November 2025, remote</p><h3>Bumpcube</h3><p class="role">Full Stack Engineer and Product Development Manager</p></div><p>Built a customer portal for web and mobile, used by around 200 people. Also rebuilt the company website and wrote a Telegram bot for internal support.</p><p class="small">Flutter, Node.js, MySQL, WordPress, Docker, Python</p></div></article>
+<article class="card rise"><div class="body"><div class="job-head"><p class="small">February to June 2022, Jakarta</p><h3>XL Axiata</h3><p class="role">IT Intern, IT Directorate</p></div><p>Built automated reports for more than 20 internal teams, and dashboards the directorate used to follow sales figures.</p><p class="small">Power BI, Excel</p></div></article>
+</div></div></section>
+<section class="section alt" id="work"><div class="wrap">
+<header class="section-head"><h2>Selected work</h2><p class="lead">Each one reads in about a minute.</p></header>
+<div class="cards"><article class="card link rise wide side"><div class="pic tall"><div class="panels"><div class="panel"><strong>Conversation</strong>
+<div class="bubble photo"><svg viewBox="0 0 184 96" width="184" height="96" role="img" aria-label="Drawing of a small terrace"><rect width="184" height="96" fill="#a9d5f4"/><rect y="56" width="184" height="40" fill="#d9c9b0"/><path d="M0 64h184M0 76h184M0 88h184" stroke="#c2ae90" stroke-width="2"/><circle cx="150" cy="20" r="10" fill="#fff6d8"/><path d="M14 56c0-22 10-30 18-34 8 6 16 16 16 34z" fill="#6fae8d"/></svg><span>Would one fit on this terrace?</span></div>
+<div class="bubble me">It looks like it would. Shall I book a short call so the team can check the size?</div>
+<div class="bubble voice"><svg viewBox="0 0 96 20" width="96" height="20" role="img" aria-label="Voice note"><path d="M2 8v4M9 5v10M16 2v16M23 6v8M30 3v14M37 7v6M44 4v12M51 1v18M58 6v8M65 4v12M72 7v6M79 3v14M86 6v8M93 8v4" stroke="#5a3fcf" stroke-width="3" stroke-linecap="round"/></svg><span>0:12</span></div></div>
+<div class="panel"><strong>What runs behind it</strong><ol class="steps"><li><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#c9f4e0"/><path d="M6 10.5l2.6 2.6L14 7.6" fill="none" stroke="#0b6a4a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Message received</li><li><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#c9f4e0"/><path d="M6 10.5l2.6 2.6L14 7.6" fill="none" stroke="#0b6a4a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Photo and voice read</li><li><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#c9f4e0"/><path d="M6 10.5l2.6 2.6L14 7.6" fill="none" stroke="#0b6a4a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Reply sent</li><li><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#c9f4e0"/><path d="M6 10.5l2.6 2.6L14 7.6" fill="none" stroke="#0b6a4a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Call booked</li><li><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="none" stroke="#5a3fcf" stroke-width="2"/><circle cx="10" cy="10" r="4" fill="#5a3fcf"/></svg>Watchdog looks for anyone left waiting</li></ol></div></div><span class="tag">Demo data</span></div><div class="body"><h3><a href="/work/ai-sales-agent/">Bringing an AI sales agent back from an outage</a></h3><p>Amara answers leads on WhatsApp and Instagram. TGS built the original. When the platform under it went offline and nothing could be exported, I rebuilt the message flow in n8n.</p><p class="result"><b>5 days</b><span>live again ahead of the vendor</span></p><p class="more">Read the case study <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></p></div></article><article class="card link rise"><div class="pic pic-2"><div class="panels"><div class="panel fill"><div class="row"><strong>Leads this week</strong><span class="row"><span class="key"><i></i>CRM</span><span class="key"><i class="b"></i>Report</span></span></div><svg viewBox="0 0 480 96" width="100%" role="img" aria-label="Demo chart. The CRM count and the report count match on all seven days."><g fill="#5a3fcf"><rect x="8" y="40" width="20" height="56" rx="4"/><rect x="76" y="24" width="20" height="72" rx="4"/><rect x="144" y="52" width="20" height="44" rx="4"/><rect x="212" y="12" width="20" height="84" rx="4"/><rect x="280" y="32" width="20" height="64" rx="4"/><rect x="348" y="60" width="20" height="36" rx="4"/><rect x="416" y="68" width="20" height="28" rx="4"/></g><g fill="#35bfd6"><rect x="32" y="40" width="20" height="56" rx="4"/><rect x="100" y="24" width="20" height="72" rx="4"/><rect x="168" y="52" width="20" height="44" rx="4"/><rect x="236" y="12" width="20" height="84" rx="4"/><rect x="304" y="32" width="20" height="64" rx="4"/><rect x="372" y="60" width="20" height="36" rx="4"/><rect x="440" y="68" width="20" height="28" rx="4"/></g></svg></div></div><span class="tag">Demo data</span></div><div class="body"><h3><a href="/work/lead-report/">A lead report that matches the CRM</a></h3><p>Counts now sync from the CRM to a database three times a day. If a fetch comes back incomplete, the sync refuses it.</p><p class="result"><b>1,701</b><span>figures checked, 0 differences</span></p><p class="more">Read the case study <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></p></div></article><article class="card link rise"><div class="pic pic-3"><div class="panels"><div class="panel fill"><div class="row"><strong>Early November</strong><span>5 of 18 pages at 85 or above</span></div><svg viewBox="0 0 480 24" width="100%" aria-hidden="true"><rect x="0.0" width="24" height="24" rx="8" fill="#5a3fcf"/><rect x="26.8" width="24" height="24" rx="8" fill="#5a3fcf"/><rect x="53.6" width="24" height="24" rx="8" fill="#5a3fcf"/><rect x="80.4" width="24" height="24" rx="8" fill="#5a3fcf"/><rect x="107.2" width="24" height="24" rx="8" fill="#5a3fcf"/><rect x="134.0" width="24" height="24" rx="8" fill="#dfe4f2"/><rect x="160.8" width="24" height="24" rx="8" fill="#dfe4f2"/><rect x="187.6" width="24" height="24" rx="8" fill="#dfe4f2"/><rect x="214.4" width="24" height="24" rx="8" fill="#dfe4f2"/><rect x="241.2" width="24" height="24" rx="8" fill="#dfe4f2"/><rect x="268.0" width="24" height="24" rx="8" fill="#dfe4f2"/><rect x="294.8" width="24" height="24" rx="8" fill="#dfe4f2"/><rect x="321.6" width="24" height="24" rx="8" fill="#dfe4f2"/><rect x="348.4" width="24" height="24" rx="8" fill="#dfe4f2"/><rect x="375.2" width="24" height="24" rx="8" fill="#dfe4f2"/><rect x="402.0" width="24" height="24" rx="8" fill="#dfe4f2"/><rect x="428.8" width="24" height="24" rx="8" fill="#dfe4f2"/><rect x="455.6" width="24" height="24" rx="8" fill="#dfe4f2"/></svg><div class="row"><strong>23 December</strong><span>18 of 18, all at 96 or above</span></div><svg viewBox="0 0 480 24" width="100%" aria-hidden="true"><rect x="0.0" width="24" height="24" rx="8" fill="#5a3fcf"/><rect x="26.8" width="24" height="24" rx="8" fill="#5a3fcf"/><rect x="53.6" width="24" height="24" rx="8" fill="#5a3fcf"/><rect x="80.4" width="24" height="24" rx="8" fill="#5a3fcf"/><rect x="107.2" width="24" height="24" rx="8" fill="#5a3fcf"/><rect x="134.0" width="24" height="24" rx="8" fill="#5a3fcf"/><rect x="160.8" width="24" height="24" rx="8" fill="#5a3fcf"/><rect x="187.6" width="24" height="24" rx="8" fill="#5a3fcf"/><rect x="214.4" width="24" height="24" rx="8" fill="#5a3fcf"/><rect x="241.2" width="24" height="24" rx="8" fill="#5a3fcf"/><rect x="268.0" width="24" height="24" rx="8" fill="#5a3fcf"/><rect x="294.8" width="24" height="24" rx="8" fill="#5a3fcf"/><rect x="321.6" width="24" height="24" rx="8" fill="#5a3fcf"/><rect x="348.4" width="24" height="24" rx="8" fill="#5a3fcf"/><rect x="375.2" width="24" height="24" rx="8" fill="#5a3fcf"/><rect x="402.0" width="24" height="24" rx="8" fill="#5a3fcf"/><rect x="428.8" width="24" height="24" rx="8" fill="#5a3fcf"/><rect x="455.6" width="24" height="24" rx="8" fill="#5a3fcf"/></svg></div></div><span class="tag">Real scores, wellnessbysolace.com</span></div><div class="body"><h3><a href="/work/website-speed/">A company site that loads fast on a phone</a></h3><p>The site was a team build. I led the go live, then the speed work: images, fonts, caching and a weekly check that emails when a page slips.</p><p class="result"><b>96 to 100</b><span>mobile PageSpeed on 18 pages</span></p><p class="more">Read the case study <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></p></div></article><article class="card link rise"><div class="pic pic-4"><div class="panels"><div class="panel fill"><table class="table"><caption class="sr">Demo export of four messages</caption><thead><tr><th scope="col">Message</th><th scope="col">Sent by</th></tr></thead><tbody><tr><td>Is this for home use?</td><td><span class="who">Lead</span></td></tr><tr><td>Yes. Which size are you after?</td><td><span class="who ai">AI agent</span></td></tr><tr><td>Two people, on a rooftop.</td><td><span class="who">Lead</span></td></tr><tr><td>I can call you at three.</td><td><span class="who team">Team</span></td></tr></tbody></table></div></div><span class="tag">Demo data</span></div><div class="body"><h3><a href="/work/conversation-export/">Reading a year of conversations safely</a></h3><p>A read-only export of the CRM's conversations, with 79 automated tests and a clear label for who sent what: lead, AI or team.</p><p class="result"><b>56,958</b><span>messages, 0 errors</span></p><p class="more">Read the case study <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></p></div></article><article class="card link rise"><div class="pic pic-5"><ol class="flow"><li><strong>Ad</strong><small>Search or social</small></li><li><strong>Landing page</strong><small>One short form</small></li><li><strong>Your plans?</strong><small>Buying or just looking</small></li><li><strong>Right page</strong><small>Quote or guide</small></li><li><strong>WhatsApp</strong><small>Email if it can't send</small></li><li><strong>Sales team</strong><small>With the full context</small></li></ol><span class="tag">Demo data</span></div><div class="body"><h3><a href="/work/ad-to-chat/">From ad click to a sales conversation</a></h3><p>Landing pages, forms and WhatsApp follow-up in one place, so someone ready to buy and someone just looking each get the right next step.</p><p class="result"><b>USD 53</b><span>saved every billing cycle</span></p><p class="more">Read the case study <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></p></div></article></div>
+</div></section>
+<section class="section" id="projects"><div class="wrap">
+<header class="section-head"><h2>Past projects</h2></header>
+<div class="card rise"><ul class="list"><li><b>Exhibition lead capture</b><span>A stand form with 22 branches. Also found and added 30 contacts missing from the CRM</span><span class="small">Wellness by Solace</span></li><li><b>Overtime tracking</b><span>From request form to manager approval to running balance</span><span class="small">Wellness by Solace</span></li><li><b>Office internet failover</b><span>Two lines, with the automatic switch tested</span><span class="small">Wellness by Solace</span></li><li><b>Shared inbox to CRM</b><span>Emails become CRM conversations, at no extra cost</span><span class="small">Wellness by Solace</span></li><li><b>Old contact recovery</b><span>1,085 phone numbers read from old file names with Python</span><span class="small">Wellness by Solace</span></li><li><b>Indonesian website</b><span>Product pages in Bahasa Indonesia, with a language switch</span><span class="small">Wellness by Solace</span></li><li><b>Claude rollout</b><span>Guides and sessions for five departments</span><span class="small">Wellness by Solace</span></li><li><b><a href="https://github.com/unwavvycats/viberate">Viberate</a></b><span>Offline dictation app for Windows, in Electron and Python</span><span class="small">GitHub</span></li><li><b>Customer portal</b><span>Web and mobile in Flutter, for around 200 users</span><span class="small">Bumpcube</span></li><li><b>Company website rebuild</b><span>WordPress, packaged with Docker</span><span class="small">Bumpcube</span></li><li><b>Telegram support bot</b><span>Answers internal support questions, in Python</span><span class="small">Bumpcube</span></li><li><b>NOVA</b><span></span><span class="small">Brawijaya University</span></li></ul></div>
+</div></section>
+<section class="section alt" id="milestones"><div class="wrap split">
+<header class="section-head"><h2>Milestones</h2></header>
+<ol class="time"><li class="rise"><span class="when">University</span><div><b>Computer Engineering at Brawijaya University</b><p>Malang, Indonesia.</p></div></li><li class="rise"><span class="when">February 2022</span><div><b>IT Intern at XL Axiata</b><p>Reporting for the IT Directorate in Jakarta, until June.</p></div></li><li class="rise"><span class="when">September 2023</span><div><b>Graduated</b><p>Bachelor of Engineering in Computer Engineering.</p></div></li><li class="rise"><span class="when">February 2024</span><div><b>Joined Bumpcube</b><p>Full stack work and product development, remote.</p></div></li><li class="rise"><span class="when">November 2025</span><div><b>Joined Wellness by Solace</b><p>IT and AI Optimisation Specialist, based in Bali.</p></div></li><li class="rise"><span class="when">March 2026</span><div><b>Took on Amara's daily running from TGS</b><p>Wrote the first version of its system wiki.</p></div></li><li class="rise"><span class="when">April 2026</span><div><b>Led the new company website live</b><p>Google found 52 pages on the first day.</p></div></li><li class="rise"><span class="when">May 2026</span><div><b>Moved Amara to a new AI model</b><p>With limits agreed in advance for switching back.</p></div></li><li class="rise"><span class="when">October 2026</span><div><b>Exported 56,958 messages for analysis</b><p>0 errors.</p></div></li><li class="rise"><span class="when">December 2026</span><div><b>Brought Amara back after a vendor outage</b><p>Live again five days before the vendor.</p></div></li><li class="rise"><span class="when">December 2026</span><div><b>All 18 menu pages at 96 or above on mobile</b><p>Up from 5 pages at 85 in early November.</p></div></li></ol>
+</div></section>
+<section class="contact" id="contact">
+<div class="cloud"><img src="/img/cloud-front.v1.webp" width="2400" height="560" alt="" loading="lazy"></div>
+<div class="wrap contact-row"><img class="face" src="/img/farhan.v1.webp" width="96" height="96" alt="Farhan Fathurrahman" loading="lazy"><h2>Let's talk</h2>
+<p class="lead">If you have a system that needs building, fixing or looking after, send me a message.</p>
+<div class="buttons"><a class="button main" href="mailto:aanmusafarhan@gmail.com">aanmusafarhan@gmail.com</a><a class="button" href="https://wa.me/6287857583000">WhatsApp +62 878 5758 3000</a><a class="button" href="https://www.linkedin.com/in/farhanfathurrahman/">LinkedIn</a></div>
+<p class="foot small">Farhan Fathurrahman, 2026</p></div>
+</section>
+</main>
+<script type="module" src="/js/site.js"></script>
+<script type="module" src="/js/sky.js"></script>
 </body>
 </html>

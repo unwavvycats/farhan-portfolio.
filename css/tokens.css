@@ -1,0 +1,56 @@
+/* Every size, colour, radius, shadow and movement on the site comes from here. */
+@font-face{font-family:Onest;src:url(/fonts/onest-latin.v1.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{
+  /* spacing, steps of 4 px */
+  --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:20px;--s6:24px;--s7:28px;--s8:32px;--s10:40px;--s12:48px;--s16:64px;--s18:72px;--s24:96px;--s32:128px;
+  --edge:var(--s6);              /* page margin */
+  --page:1200px;                 /* content width */
+  --section:var(--s32);          /* between sections */
+  --head:var(--s10);             /* section heading to content */
+  --cards:var(--s6);             /* between cards */
+  --card-pad:var(--s3);          /* card edge to picture */
+  --card-body:var(--s7);         /* card edge to text, inside card-pad */
+  --card-gap:var(--s4);          /* between items of text */
+  --control:var(--s12);          /* button height */
+  --menu-item:44px;
+  --hair:1px;--focus:3px;
+  --intro:560px;--figures:576px;--article:800px;      /* text column widths */
+  --col-s:200px;--col-l:440px;--pic-min:260px;        /* smallest useful sizes */
+  --sky-tall:720px;--cloud-l:max(56%,520px);--cloud-r:max(62%,560px);--cloud-bank:max(112%,1180px);
+  /* radius: inner = outer - padding. Hairlines are shadows, so border is 0 */
+  --r1:40px;
+  --r2:calc(var(--r1) - var(--card-pad));
+  --r3:calc(var(--r2) - var(--s3));
+  --r-min:8px;                   /* used when the sum reaches zero */
+  --r-full:9999px;
+  /* colour */
+  --ink:#1b1a3a;--ink-2:#3b3a5c;--ink-3:#4a4969;
+  --violet:#5a3fcf;--violet-deep:#4b34b8;--violet-soft:#ebe7fb;--on-violet:#fff;
+  --teal:#35bfd6;--ok:#c9f4e0;--ok-ink:#0b6a4a;--mute:#dfe4f2;--mist:#eef4fb;
+  --ground:#f7fbfe;--paper:#fff;--glass:rgba(255,255,255,.86);--glass-menu:rgba(255,255,255,.84);--tag:rgba(255,255,255,.84);
+  --sky-1:#86c4f0;--sky-2:#b3dff7;--sky-3:#dcf3fb;--dawn:rgba(201,194,255,.4);
+  --glow-blue:rgba(214,232,251,.9);--glow-violet:rgba(228,224,250,.85);--glow-mint:rgba(214,245,236,.8);--none:rgba(247,251,254,0);
+  --pic-1:linear-gradient(160deg,#cfe6fb,#dcdcfb);--pic-2:linear-gradient(160deg,#c8ecf6,#cfe2fb);--pic-3:linear-gradient(160deg,#c9f1e4,#cbe8f8);--pic-4:linear-gradient(160deg,#dcdcfb,#d3ecf9);--pic-5:linear-gradient(160deg,#cbe8f8,#dfe0fb);
+  --gloss:linear-gradient(180deg,#7257df 0%,#5a3fcf 55%,#5338c4 100%);
+  --spectrum:linear-gradient(180deg,#714fe1,#3aa7ec,#00c9cf,#4fd894,#a9e35a);
+  /* type */
+  --font:Onest,"Segoe UI",system-ui,sans-serif;
+  --t1:13px;--t2:14px;--t-menu:15px;--t3:16px;--t4:18px;--t5:24px;--t6:32px;--t7:40px;--t8:48px;
+  --l1:20px;--l3:24px;--l4:28px;--l5:32px;--l6:40px;--l7:48px;--l8:56px;
+  --w-text:400;--w-mid:500;--w-bold:600;--tight:-.02em;--measure:640px;
+  /* shadow */
+  --shadow-line:inset 0 0 0 var(--hair) var(--paper);
+  --shadow-card:var(--shadow-line),0 24px 56px rgba(75,82,170,.14);
+  --shadow-menu:var(--shadow-line),0 12px 32px rgba(75,82,170,.18);
+  --shadow-button:inset 0 1px 0 rgba(255,255,255,.5),0 8px 20px rgba(83,56,196,.28);
+  --shadow-face:0 0 0 var(--s1) var(--paper),0 12px 32px rgba(75,82,170,.18);
+  --frost:blur(16px) saturate(1.3);
+  /* movement: one easing family. ease settles in, ease-open also starts gently */
+  --ease:cubic-bezier(.22,.8,.24,1);--ease-open:cubic-bezier(.6,0,.24,1);
+  --d1:.16s;--d2:.28s;--d3:.52s;--d4:1.6s;--drift:48s;
+}
+@media (max-width:767px){:root{
+  --edge:var(--s4);--section:var(--s24);--head:var(--s8);--cards:var(--s4);
+  --card-pad:var(--s2);--card-body:var(--s4);--r1:32px;--r3:calc(var(--r2) - var(--s2));
+  --t6:28px;--l6:36px;--t7:32px;--l7:40px;--t8:36px;--l8:44px;
+}}
