@@ -146,16 +146,16 @@ async function start() {
     layers.forEach((p) => { const d = +p.dataset.depth; p.style.transform = `translate3d(${(-lean.x * d).toFixed(2)}px,${(-lean.y * d * 0.5).toFixed(2)}px,0)`; });
   };
 
-  let live = false, seen = true, last = 0, slow = 0, count = 0, frame = 0, gone = false;
+  let live = false, seen = true, last = 0, slow = 0, count = 0, bad = 0, good = 0, retries = 2, frame = 0, gone = false;
   const giveUp = () => { gone = true; live = false; cancelAnimationFrame(frame); document.documentElement.classList.remove('gl'); };
   const tick = (now) => {
     if (!live) return;
     const gap = now - last; last = now;
     move(Math.min(gap, 34) / 1000, now / 1000); draw();
-    if (gap < 250) { slow += gap; count++; }
-    if (count === 45) { // step the resolution down, then stop, if the device struggles
-      const mean = slow / count; slow = count = 0;
-      if (mean > 21 && scale > 0.8) { scale = Math.max(0.75, scale * 0.75); size(); } else if (mean > 38) { giveUp(); return; }
+    if (gap < 250) { slow += gap > 24; count++; }
+    if (count === 60) { // sharpness steps down only when slow frames persist, and steps back up when they stop
+      const rough = slow > 30; slow = count = 0; bad = rough ? bad + 1 : 0; good = rough ? 0 : good + 1;
+      if (bad >= 2 && scale > floor) { scale = Math.max(floor, scale * 0.75); bad = 0; size(); } else if (bad >= 5) { giveUp(); return; } else if (good >= 4 && scale < best && retries) { retries--; good = 0; scale = Math.min(best, scale / 0.75); size(); }
     }
     frame = requestAnimationFrame(tick);
   };
@@ -164,11 +164,14 @@ async function start() {
   box.append(canvas); size(); boot.report('engine', 1);
   // Warm up behind the loading screen, and choose a resolution the device can hold.
   const dot = new Uint8Array(4);
-  for (let i = 0; i < 6; i++) {
+  const best = scale, floor = Math.min(1, best), costs = [];
+  for (let i = 0; i < 8; i++) {
     const t = performance.now(); move(0.016, i * 0.016); draw(); gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, dot);
-    const cost = performance.now() - t; if (i > 1 && cost > 12 && scale > 0.8) { scale = Math.max(0.75, scale * 0.75); size(); }
-    boot.report('warm', (i + 1) / 6); await new Promise((r) => setTimeout(r, 0));
+    if (i > 2) costs.push(performance.now() - t);
+    boot.report('warm', (i + 1) / 8); await new Promise((r) => setTimeout(r, 0));
   }
+  const cost = costs.sort((a, b) => a - b)[2];
+  if (cost > 12 && scale > floor) { scale = Math.max(floor, scale * Math.sqrt(10 / cost)); size(); }
   if (boot.light()) { canvas.remove(); return; }
 
   const locate = (e) => {

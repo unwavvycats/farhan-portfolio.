@@ -21,6 +21,8 @@ p,li{text-wrap:pretty}
 @supports (backdrop-filter:blur(1px)){.menu{backdrop-filter:var(--frost);-webkit-backdrop-filter:var(--frost)}}
 .menu-track{position:relative;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;border-radius:var(--r-full)}
 .menu-track::-webkit-scrollbar{display:none}
+.more-l{--fade-l:var(--s6)}.more-r{--fade-r:var(--s6)}
+.more-l,.more-r{-webkit-mask-image:linear-gradient(90deg,transparent,#000 var(--fade-l,0%),#000 calc(100% - var(--fade-r,0%)),transparent);mask-image:linear-gradient(90deg,transparent,#000 var(--fade-l,0%),#000 calc(100% - var(--fade-r,0%)),transparent)}
 .menu ul{display:flex;gap:var(--s1);width:max-content}
 .menu li>*{display:flex;align-items:center;height:var(--menu-item);padding-inline:var(--s5);border-radius:var(--r-full);font-size:var(--t-menu);font-weight:var(--w-mid);white-space:nowrap}
 .menu a{transition:background-color var(--d1) var(--ease)}
@@ -239,7 +241,6 @@ p,li{text-wrap:pretty}
 @media (max-width:767px){
   .menu{top:var(--s4)}
   .menu li>*{padding-inline:var(--s4)}
-  .menu-track{mask-image:none}
   .hero-gap{height:var(--s18)}
   .name-row{padding-block:var(--s8) var(--s6)}
   .cloud-l{top:12%}.cloud-r{top:4%}

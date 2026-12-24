@@ -34,6 +34,8 @@ if (nav) {
     const to = e.key === 'ArrowRight' ? i + 1 : e.key === 'ArrowLeft' ? i - 1 : -1;
     if (links[to]) { e.preventDefault(); links[to].focus(); }
   }));
-  const place = () => show(current < 0 ? Math.max(fixed, 0) : current, true);
+  const edges = () => { track.classList.toggle('more-l', track.scrollLeft > 4); track.classList.toggle('more-r', track.scrollLeft + track.clientWidth < track.scrollWidth - 4); };
+  track.addEventListener('scroll', edges, { passive: true });
+  const place = () => { show(current < 0 ? Math.max(fixed, 0) : current, true); edges(); };
   nav.classList.add('on'); place(); spy(); document.fonts.ready.then(place); addEventListener('resize', place);
 }
